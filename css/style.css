@@ -27,3 +27,30 @@
     transform: scale(1.025);
   }
 }
+
+.story-photo {
+  margin: 2rem 0;
+}
+.story-photo img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 32rem;
+}
+.story-photo figcaption {
+  max-width: 65ch;
+  margin-top: .65rem;
+  color: var(--ink);
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+.story-photo small {
+  display: block;
+  margin-top: .25rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+.story-photo a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
